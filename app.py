@@ -14,6 +14,7 @@ import feedparser
 
 FEEDS = {
     "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
+    "Daily CyberSecurity": "https://securityonline.info/feed",
     "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
     "Krebs on Security": "https://krebsonsecurity.com/feed/",
     "Dark Reading": "https://www.darkreading.com/rss.xml",
